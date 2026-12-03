@@ -1,27 +1,34 @@
 /* O seletor universal (*) aplica estas regras a todos os elementos. */
 * {
-    margin: 0;              /* Zera o espaço externo. */
-    padding: 0;             /* Zera o espaço interno. */
-    box-sizing: border-box; /* A largura declarada inclui o padding e a borda. */
+    margin: 0;
+    /* Zera o espaço externo. */
+    padding: 0;
+    /* Zera o espaço interno. */
+    box-sizing: border-box;
+    /* A largura declarada inclui o padding e a borda. */
 }
 
 /* Define a fonte, a altura das linhas e as cores gerais da página. */
 body {
     font-family: system-ui, sans-serif, Arial, Helvetica;
-    line-height: 1.6; /* A altura da linha é 1,6 vez o tamanho da fonte. */
+    line-height: 1.6;
+    /* A altura da linha é 1,6 vez o tamanho da fonte. */
     color: #24352e;
     background-color: #f5f6f2;
 }
 
 /* Estiliza o cabeçalho, que reúne o título, o menu e a descrição. */
 .cabecalho {
-    padding: 36px 20px; /* 36px em cima e embaixo, 20px nas laterais. */
+    padding: 36px 20px;
+    /* 36px em cima e embaixo, 20px nas laterais. */
     text-align: center;
     background-color: #e5ede4;
 }
 
 /* A vírgula aplica as mesmas regras a h1, h2 e h3. */
-h1, h2, h3 {
+h1,
+h2,
+h3 {
     margin-bottom: 20px;
     line-height: 1.2;
     color: #24352e;
@@ -40,7 +47,8 @@ h1 {
 
 /* No nav, o Flexbox centraliza a lista ul.
    No rodapé, ele organiza e centraliza os itens de contato. */
-nav, .rodape {
+nav,
+.rodape {
     display: flex;
     justify-content: center;
     gap: 20px;
@@ -49,11 +57,15 @@ nav, .rodape {
 
 /* Os li são filhos diretos da ul. Aplicar Flexbox aqui os coloca lado a lado. */
 nav ul {
-    list-style: none;    /* Remove as bolinhas da lista. */
+    list-style: none;
+    /* Remove as bolinhas da lista. */
     display: flex;
-    align-items: center; /* Alinha os itens na vertical dentro da linha. */
-    gap: 20px;           /* Deixa espaço entre os itens. */
-    flex-wrap: wrap;     /* Permite que os itens passem para outra linha. */
+    align-items: center;
+    /* Alinha os itens na vertical dentro da linha. */
+    gap: 20px;
+    /* Deixa espaço entre os itens. */
+    flex-wrap: wrap;
+    /* Permite que os itens passem para outra linha. */
 }
 
 /* Define a aparência padrão de todos os links. */
@@ -77,12 +89,15 @@ a:hover {
        e o perfil recebe uma parte. */
     grid-template-columns: 3fr 1fr;
 
-    gap: 20px;     /* Espaço entre os painéis. */
-    padding: 20px; /* Espaço entre os painéis e os limites do contêiner. */
+    gap: 20px;
+    /* Espaço entre os painéis. */
+    padding: 20px;
+    /* Espaço entre os painéis e os limites do contêiner. */
 }
 
 /* A área de publicações e o perfil têm fundo branco e cantos arredondados. */
-main, .perfil {
+main,
+.perfil {
     padding: 24px;
     background-color: white;
     border-radius: 16px;
@@ -123,6 +138,21 @@ main, .perfil {
     /* O Grid centraliza as iniciais dentro do círculo nos dois eixos. */
     display: grid;
     place-items: center;
+}
+
+/* configurar o botão de ação do perfil, que é um link estilizado. */
+button {
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: 1px solid #dce4da;
+    background-color: #e5ede4;
+    color: #245c47;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #dce4da;
+    color: #7a7206;
 }
 
 /* Define o espaço interno e as cores do rodapé. */
