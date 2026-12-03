@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,44 +7,58 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- Cabeçalho com o título e os link para as área do Sistema -->
-     <header class="cabecalho">
+
+    <!-- Cabeçalho com o título, a navegação e a descrição do sistema. -->
+    <header class="cabecalho">
         <h1>Sistema FrontEnd 1</h1>
-        <nav aria-label="Navegação Principal">
+
+        <nav aria-label="Navegação principal">
             <ul>
-                <li><a href="#post">Publicações</a></li>
-                <li><a href="#sobre">Sobre sistema</a></li>
+                <!-- O destino de cada link corresponde ao id de uma área. -->
+                <li><a href="#posts">Publicações</a></li>
+                <li><a href="#sobre">Sobre o sistema</a></li>
                 <li><a href="#contato">Contato</a></li>
             </ul>
-
-            <p>Aprendendo HTML, CSS e JavaScript</p>
-
         </nav>
-     </header>
-     <!-- Organização do conteúdo principal via CSS em duas colunas -->
 
-     <div class="layout">
+        <p>Aprendendo HTML, CSS e JavaScript</p>
+    </header>
+
+    <!-- O CSS organiza o conteúdo principal e o perfil em duas colunas. -->
+    <div class="layout">
 
         <main id="posts">
             <h2>Publicações</h2>
+
+            <!-- Cada article representa uma publicação. -->
             <article class="post">
                 <h3>Meu primeiro post</h3>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p>
             </article>
+
             <article class="post">
                 <h3>Meu segundo post</h3>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p>
             </article>
         </main>
-        <!-- O perfil complementa o conteúdo principal -->
-        <aside id="sobre">
+
+        <!-- O perfil complementa o conteúdo principal. -->
+        <aside id="sobre" class="perfil">
             <h2>Sobre o sistema</h2>
             <div class="avatar" aria-hidden="true">AL</div>
             <p><strong>Nome do Desenvolvedor</strong></p>
             <p>Desenvolvedor web com experiência em HTML, CSS e JavaScript.</p>
         </aside>
-     </div>
-    
+
+    </div>
+
+    <!-- Rodapé com informações de contato. -->
+    <footer id="contato" class="rodape">
+        <span>Aula de FrontEnd</span>
+        <a href="mailto:exemplo@email.com">exemplo@email.com</a>
+        <span>Goiânia, GO</span>
+    </footer>
+
     <script src="js/script.js"></script>
 </body>
 </html>
